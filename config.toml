@@ -1,0 +1,37 @@
+# AdProtect Config
+# Bot reads this file at startup: restart the bot after each modification.
+
+# Roles that are whitelisted will never be filtered, on all servers where the bot is present.
+# Roles names (uppercase, accents and emojis ignored) or role IDs.
+whitelist_roles = [
+    "ADMINISTRATEUR",
+    "MODERATEUR",
+]
+
+# The exact number of images in a message that triggers quarantine.
+# Set to [4] if too many legitimate members are being blocked with 2 images.
+suspicious_image_counts = [2, 4]
+
+# @everyone and @here are always blocked.
+# true : block role mentions (for all roles; ex: @Admin or @Moderator).
+block_role_mentions = false
+
+# The same message containing a link, posted twice within this time frame, is treated as spam.
+duplicate_window_seconds = 120
+
+# The number of VirusTotal engines that must flag a link in order to block it.
+malicious_threshold = 1
+
+# Domains that are still blocked, including subdomains.
+blacklisted_domains = [
+    "disboard.org",
+    "discord.gg",
+    "discord.io",
+    "discord.me",
+    "discordlist.net",
+    "discordservers.com",
+    "discordsl.com",
+    "discords.com",
+    "discordapp.com/invite",
+    "discord.com/invite",
+]
